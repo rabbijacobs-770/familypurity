@@ -22,6 +22,12 @@
 <link rel="stylesheet" href="assets/site.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://www.familypurity.com/#organization", "name": "Family Purity", "url": "https://www.familypurity.com/", "logo": "https://www.familypurity.com/favicon.svg", "founder": {"@id": "https://www.familypurity.com/#rabbi-jacobs"}, "contactPoint": {"@type": "ContactPoint", "contactType": "customer support", "telephone": "+972-58-792-1788", "availableLanguage": ["English", "Hebrew"]}}, {"@type": "Person", "@id": "https://www.familypurity.com/#rabbi-jacobs", "name": "Rabbi Fishel Jacobs", "jobTitle": "Rabbi", "url": "https://www.familypurity.com/#about", "image": "https://www.familypurity.com/images/rabbi-portrait.jpg", "description": "Ordained by the Chief Rabbis of Israel in 1998, author of eight books on practical halacha, and responding rabbi for leading family purity websites since 2009.", "knowsAbout": ["Jewish family purity", "Taharat HaMishpacha", "Niddah", "Mikveh", "Halacha"], "worksFor": {"@id": "https://www.familypurity.com/#organization"}, "sameAs": ["https://rabbijacobs.com/", "https://mytwokings.com/"]}, {"@type": "WebSite", "@id": "https://www.familypurity.com/#website", "url": "https://www.familypurity.com/", "name": "Family Purity", "publisher": {"@id": "https://www.familypurity.com/#organization"}, "inLanguage": "en"}, {"@type": "Book", "name": "Family Purity: A Guide to Marital Fulfillment", "author": {"@id": "https://www.familypurity.com/#rabbi-jacobs"}, "url": "https://www.familypurity.com/#books", "image": "https://www.familypurity.com/images/family-p-copy_orig.jpg", "inLanguage": "en", "sameAs": ["https://www.amazon.com/dp/B0DGGB859Z"]}, {"@type": "Book", "name": "Times 2024–2030", "author": {"@id": "https://www.familypurity.com/#rabbi-jacobs"}, "url": "https://www.familypurity.com/#books", "image": "https://www.familypurity.com/images/times-cover-2024-2030-copy_orig.jpg", "inLanguage": "en", "sameAs": ["https://www.amazon.com/dp/B0DC713M2P"]}, {"@type": "Book", "name": "Study Guide for Choson and Kallah", "author": {"@id": "https://www.familypurity.com/#rabbi-jacobs"}, "url": "https://www.familypurity.com/#books", "image": "https://www.familypurity.com/images/study-guide-cover_orig.jpg", "inLanguage": "en", "sameAs": ["https://www.amazon.com/dp/B01K3HSX9O"]}, {"@type": "Book", "name": "Chochmat HaTahara", "alternateName": "חכמת הטהרה", "author": {"@id": "https://www.familypurity.com/#rabbi-jacobs"}, "url": "https://www.familypurity.com/#books", "sameAs": ["https://www.amazon.com/dp/B0HM8LZJZN"], "image": "https://www.familypurity.com/images/chochmat-hatahara-cover.jpg", "inLanguage": "he"}, {"@type": "Service", "name": "Private consultation with Rabbi Fishel Jacobs", "serviceType": "Family purity consultation", "provider": {"@id": "https://www.familypurity.com/#rabbi-jacobs"}, "offers": {"@type": "Offer", "price": "100", "priceCurrency": "USD", "description": "A 30-minute call by phone or video"}}]}</script>
 <style>@media (min-width:861px){.books{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.begin{margin:.2rem 0 0;padding:.55rem 1.2rem;border-radius:999px;background:var(--tint);font-size:1.08rem}
+.begin span{color:var(--gold);font-weight:600}
+.begin a{font-weight:600;text-decoration:none}
+.begin a:hover{text-decoration:underline}
+.path a.go{text-decoration:none;width:fit-content}
+.path a.go:hover{text-decoration:underline}
 .kids-band{margin:clamp(2rem,4vw,2.8rem) auto 0;max-width:46rem;display:grid;grid-template-columns:9.5rem minmax(0,1fr);gap:1.25rem 2rem;align-items:center;padding:1.6rem 1.9rem;border-radius:22px;background:var(--tint);border:1px dashed var(--gold)}
 .kids-band .kb-img img{display:block;width:100%;height:auto;border-radius:3px;box-shadow:0 14px 26px -14px rgba(30,20,80,.5)}
 .kids-band .he-tag{display:inline-flex}
@@ -81,19 +87,18 @@
       <div class="head center">
         <p class="eyebrow">Start here</p>
         <h2>Where are you on your journey?</h2>
-        <p class="lede">New to family purity? <a href="start-here.html">Read the simple beginner's guide &rarr;</a></p>
-        <p class="lede">Getting married? <a href="choson.html">A choson's guide &rarr;</a> &middot; <a href="kallah.html">A kallah's guide &rarr;</a></p>
-        <p class="lede">Just had a baby? Mazal tov! <a href="postpartum.html">Postpartum review &rarr;</a></p>
+        <p class="lede">Every stage of marriage brings its own questions. Begin where you are: each guide is clear, step by step, and free.</p>
+        <p class="begin"><span>New to family purity?</span> <a href="start-here.html">Begin with the simple beginner&rsquo;s guide &rarr;</a></p>
       </div>
       <div class="paths">
-        <a class="path" href="#books">
-          <div class="ph"><img src="images/ring.jpg" alt="A gold wedding band on white silk" width="720" height="480" loading="lazy"></div>
-          <div class="pb"><h3>Preparing for marriage</h3><p>Engaged couples and students.</p><span class="go">Start with the books &rarr;</span></div>
-        </a>
-        <a class="path" href="#resources">
-          <div class="ph"><img src="images/kiddush.jpg" alt="Wine and a silver kiddush cup on a Shabbat table" width="445" height="800" loading="lazy" style="object-position:center 70%"></div>
-          <div class="pb"><h3>Married couples</h3><p>Calendars, chapters and private answers.</p><span class="go">Calendars &amp; chapters &rarr;</span></div>
-        </a>
+        <div class="path">
+          <a class="ph" href="choson.html" tabindex="-1" aria-hidden="true"><img src="images/ring.jpg" alt="" width="720" height="480" loading="lazy"></a>
+          <div class="pb"><h3>Preparing for marriage</h3><p>Engaged couples and students.</p><a class="go" href="choson.html">The choson&rsquo;s guide &rarr;</a><a class="go" href="kallah.html">The kallah&rsquo;s guide &rarr;</a><a class="go" href="#books">The books &rarr;</a></div>
+        </div>
+        <div class="path">
+          <a class="ph" href="#resources" tabindex="-1" aria-hidden="true"><img src="images/kiddush.jpg" alt="" width="445" height="800" loading="lazy" style="object-position:center 70%"></a>
+          <div class="pb"><h3>Married couples</h3><p>Calendars, chapters and private answers.</p><a class="go" href="#resources">Calendars &amp; chapters &rarr;</a><a class="go" href="postpartum.html">Just had a baby? The postpartum review &rarr;</a></div>
+        </div>
         <a class="path" href="#resources">
           <div class="ph"><img src="images/hydrangea-tall.jpg" alt="Violet hydrangea blossoms" width="750" height="1000" loading="lazy"></div>
           <div class="pb"><h3>Teachers &amp; rabbis</h3><p>Printable materials, free to share.</p><p class="new-sefer">New: <span lang="he" dir="rtl" style="font-family:var(--hebrew)">חכמת הטהרה</span>, a Hebrew commentary on Yoreh De’ah.</p><span class="go">Teaching materials &rarr;</span></div>
