@@ -168,4 +168,76 @@ FAQ = {
   ('Which three mitzvos were given especially to Jewish women?', [
     'These three main commandments were given specifically to Jewish women—Shabbos and Yom Tov candle lighting, challah (kosher food), and family purity.']),
 ]),
+'birth': dict(approved=True, items=[
+  ('When does a woman become niddah during labor?', [
+    'When contractions have begun, even if the womb has begun to open, she remains pure. Even when the hospital staff says the womb has opened two or three fingers wide, she remains pure, as long as she can walk without assistance.',
+    'When contractions strengthen to the point where she feels she needs to lay down to give birth or it is so difficult for her to walk that she requires assistance, she enters the niddah state.']),
+  ('Does a woman become niddah when her water breaks?', [
+    'If the amniotic sac bursts and water flows out, this does not necessarily cause the state of niddah. However, if blood is intermingled with the fluid, she enters the niddah state.']),
+  ('May the husband be in the delivery room?', [
+    'The husband is to refrain from being present in the delivery room during delivery.']),
+  ('When can a woman go to the mikvah after childbirth?', [
+    'As soon as bleeding has ceased after the birth of a son, a woman performs the hefsek tahara, counts the seven white days and immerses in the mikveh.',
+    'After the birth of a daughter, the same cycle of purity is observed, with the condition that the mikveh night is at least fourteen days after the birth (the night between the fourteenth and fifteenth day).',
+    'If, following birth, the wife feels she has not sufficiently recovered or that she has other related medical complications, she should consult a G-d fearing medical consultant and an orthodox Rabbi expert in these laws before performing a hefsek tahara.']),
+  ('Does a miscarriage make a woman niddah?', [
+    'A miscarriage results in the niddah state, even if no blood was found.',
+    'If a miscarriage occurred up to and including the fortieth day of pregnancy, she performs a hefsek tahara as soon as blood has ceased, counts the seven white days and immerses in the mikveh.',
+    'If a miscarriage occurred from the forty-first day of pregnancy, the same cycle of purity follows with the condition that immersion in the mikveh is at least fourteen days after the miscarriage.',
+    'To assess this period of time, an orthodox Rabbi expert in these laws should be consulted.']),
+]),
+'immersion': dict(approved=True, items=[
+  ('When does a woman go to the mikvah?', [
+    'The wife goes to the mikveh on the night following the last day of the seven white days. The immersion must be after nightfall.']),
+  ('Can a bath or swimming pool be used instead of a mikvah?', [
+    'Only immersion in a kosher mikveh under constant rabbinic supervision is able to remove the wife’s niddah state. Baths, swimming pools, Jacuzzis and the like have no validity whatsoever in this context.']),
+  ('How does a woman immerse, and what blessing does she say?', [
+    'A woman immerses her whole body once, paying special attention to lowering her head deep enough as to ensure her hair is totally submerged.',
+    'She then crosses her arms under her heart, (according to some customs, a hair covering is placed over her head) and she recites the blessing:',
+    'Blessed are You, L-rd, our G-d, King of the universe, Who has sanctified us with His commandments and commanded us concerning immersion.',
+    'Then she immerses again. This second immersion is sufficient and she need not add more.']),
+  ('What does the mikvah attendant do?', [
+    'It is necessary for a woman of at least twelve years of age to supervise and insure that the fingernails are cut and cleaned as required, that there are no intervening issues on the woman’s body or hair, that hair is unknotted and that the woman immerses her entire body, including her hair, simultaneously and completely.',
+    'It is customary for the ‘Mikveh-lady’ to declare the immersion valid by saying “kosher” or some other phrase with this same meaning.']),
+  ('What if I feel nervous about immersing?', [
+    'Experience shows that many women are tense about immersing in the mikveh.',
+    'You should condition yourself mentally that no one is watching with a stopwatch and if submerging is distressing, you can go about it slowly. In fact, you should go into immersion happily.']),
+  ('Must the wife tell her husband that she has immersed?', [
+    'Before any physical contact may be resumed, she must verbally tell her husband “I’ve immersed” or “I’m pure” or similar words.',
+    'His understanding through her actions alone is insufficient.']),
+]),
+'what-is-a-mikveh': dict(approved=True, items=[
+  ('What is a mikvah?', [
+    'The word mikveh translates as a gathering of water. A mikveh, or a gathering of water, refers to naturally falling rain water which has gathered in one place. Our sages fixed a minimum amount to this body of water as being that which the full body of a person can immerse in at one time. (This is the size of the otzar, as explained further.) Once this amount of gathered water exists, any amount of drawn tap water can be added (or connected through pipes) to it and then this water too becomes “kosher” for immersion.']),
+  ('How is a mikvah built?', [
+    'Since it would be unhygienic to leave this gathered water all year long and impractical to repeatedly change it on a weekly or monthly basis, the following is done. At the time of construction, two separate components are built into the mikveh. On the bottom or side (depending on which style mikveh is being built) is a saving pool—otzar, which is connected (through an aperture(s)) to the ritual bath—that part of the structure which is visible to our eye. This ritual bath is filled on a regular basis with clean tap water which, as stated above, thereby becomes “kosher.” It is in this part of the structure that the woman immerses.']),
+  ('Is a bath or swimming pool valid instead of a mikvah?', [
+    'Only immersion in a kosher mikveh under competent rabbinic supervision causes the wife to leave her niddah state. It is critical to know that bathtubs, swimming pools, or Jacuzzis of all types do not suffice. Even if she had waited five days, performed a hefsek tahara, counted seven white days as required, but bathed in one of these, she retains her niddah state exactly as before.']),
+  ('Can a woman immerse in the ocean or a lake?', [
+    'In Jewish law there is room for immersion in natural bodies of water such as the ocean. There are numerous stipulations, not in the scope of this book. In the case where it is absolutely impossible to go to a mikveh and she must immerse in a natural body of water, she must do so only under the exact directions of an orthodox Rabbi expert in these laws. However, it must be emphasized that there are many stipulations to be clarified.']),
+  ('Does a woman remain niddah until she immerses, even after many years?', [
+    'A menstruant doesn’t leave her menstrual state until she immerses. Even if a number of years have passed, she remains forbidden until entering a proper mikveh.']),
+  ('Why does a mikvah need rabbinic supervision?', [
+    'Orthodox rabbinic supervision is necessary:',
+    ['To make sure there are no leaks, with the passing of time, in the ceramic walls or the rain water reservoir (otzar), something which could invalidate its kashrus.',
+     'To ensure that the apertures connecting the tap water in the bath with that in the otzar have a minimum opening.',
+     'That the rain water reached the reservoir properly and there remains a required minimum amount of it.',
+     'That it is clean from foreign objects.',
+     'That the depth and temperature of the water are as they should be.',
+     'That the building, especially its entrance, is situated so as to ensure maximum confidentiality for those using the mikveh.']]),
+]),
+'wedding-night': dict(approved=True, items=[
+  ('How does a bride prepare for the mikvah before her wedding?', [
+    'In preparation for the union with her new husband on the wedding night, the bride must go through the identical procedure to ascertain her purity at this time as she will during her married life, i.e. hefsek tahara, seven white days, hafifah and immersion. However, the timing of the immersion may sometimes be adjusted to the specific circumstances.',
+    'The necessity for a bride to undergo purification through a hefsek tahara, seven white days, hafifah and immersion apply even if she is post-menopausal. It applies in the case of a divorcee remarrying her husband, even if she is pregnant, and to a bride who is nursing.']),
+  ('When should the bride go to the mikvah?', [
+    'Every effort should be made so that the mikveh night is the night before the wedding. It is customary, however, to allow a gap of up to four days prior to the wedding to immerse. For example, if the wedding will take place on a Thursday night, the hefsek tahara may be on Sunday a week and a half before and the immersion may take place on the Sunday night prior to the wedding, but not any earlier.']),
+  ('Does a bride wait five days before the hefsek tahara?', [
+    'The bride may perform the hefsek tahara (see Chapter Five) when she feels bleeding has stopped, without waiting the usual five days. The reason is that there is no chance of her having had relations directly before her period (see Appendix - Five Minimum Days).']),
+  ('Should the choson and kallah see each other the week before the wedding?', [
+    'The week prior to the wedding the bride and groom should refrain from seeing one another, even during the daytime.']),
+  ('What if the bride is niddah at the wedding?', [
+    'One should not be afraid to proceed with the wedding if the bride will be in a state of niddah. In fact, the excitement of the wedding may cause a hormonal change and bring on menstruation unexpectedly, despite careful planning.',
+    'The choson should be told before the chupah if the bride is niddah.']),
+]),
 }

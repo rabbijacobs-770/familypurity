@@ -45,7 +45,7 @@ PAGES={
    'drop_lines':['On the following pages:','Illustrations, calendar','suggested use and sources'],'drop_exact':['Sources','❧','TIME OF THE ANTICIPATED MENSTRUATION','ESH','ONIS','GAH']},
 }
 
-SEO={'ch._from_the_rebbe': 'The Rebbe on Family Purity: Letters and Talks', 'ch._1_-_perfect_marriage': 'Perfect Marriage: A Torah View of Marriage', 'ch._2_-_niddah': 'Niddah: Laws of Menstruation in Jewish Law', 'ch._2_-_source_of_niddah': 'Source of Niddah: Uterine Bleeding', 'ch._2_-_gynecological_': 'Gynecological Procedures and Niddah', 'ch._3_-_stains': 'Stains (Kesamim): The Laws of Stains', 'ch._5_-_making_sure_menstruation': 'Hefsek Tahara and the Five Minimum Days', 'times_web_edition_chabad': 'Vestos: Separation Dates, Chabad Custom (Times)', 'times_web_edition_major_customs': 'Vestos: Separation Dates for All Communities (Times)'}
+SEO={'ch._from_the_rebbe': 'The Rebbe on Family Purity: Letters and Talks', 'ch._1_-_perfect_marriage': 'Perfect Marriage: A Torah View of Marriage', 'ch._2_-_niddah': 'Niddah: Laws of Menstruation in Jewish Law', 'ch._2_-_source_of_niddah': 'Source of Niddah: Uterine Bleeding', 'ch._2_-_gynecological_': 'Gynecological Procedures and Niddah', 'ch._3_-_stains': 'Stains (Kesamim): The Laws of Stains', 'ch._5_-_making_sure_menstruation': 'Hefsek Tahara: How and When to Do It', 'times_web_edition_chabad': 'Vestos: Separation Dates, Chabad Custom (Times)', 'times_web_edition_major_customs': 'Vestos: Separation Dates for All Communities (Times)'}
 for k,v in SEO.items(): PAGES[k]["seo"]=v
 
 # Chapters from the current edition's full text (FP_Text_copy.pdf, attached by Rabbi Jacobs 2026-10-23);
@@ -82,16 +82,16 @@ BOOK_HEAD=['FAMILY PURITY','CHAPTER 4','CHAPTER 8','CHAPTER 10','CHAPTER 9','CHA
 for _name,_slug,_num,_title,_desc,_seo in [
  ('book_ch4_absence','absence-makes-the-heart-grow-fonder','Chapter 4','Absence Makes the Heart Grow Fonder',
   'Chapter 4 of Family Purity by Rabbi Fishel Jacobs: the laws of separation while the wife is niddah, and the reasons behind them, with sources.',
-  'Harchakos: The Laws of Separation (Absence Makes the Heart Grow Fonder)'),
+  'Harchakos: What a Couple Avoids While She Is Niddah'),
  ('book_ch8_intervening','intervening-substances','Chapter 8','Intervening Substances',
   'Chapter 8 of Family Purity by Rabbi Fishel Jacobs: intervening substances (chatzitzah) that can invalidate immersion, on the body, hair, nails and teeth, with sources.',
   'Chatzitzah: Intervening Substances and Immersion'),
  ('book_ch10_immersion','immersion','Chapter 10','Immersion',
   'Chapter 10 of Family Purity by Rabbi Fishel Jacobs: the immersion in the mikveh, when it takes place, the blessing, and the role of the mikveh attendant, with sources.',
-  'Tevilah: Immersion in the Mikveh'),
+  'Going to the Mikvah: Immersion, the Blessing and the Attendant'),
  ('book_ch9_mikveh','what-is-a-mikveh','Chapter 9','What Is a Mikveh?',
   'Chapter 9 of Family Purity by Rabbi Fishel Jacobs: what a mikveh is, how a kosher mikveh is built, and why its supervision matters, with sources.',
-  'What Is a Mikveh? The Laws of a Kosher Mikveh'),
+  'What Is a Mikvah (Mikveh)? How a Kosher Mikvah Is Built'),
  ('book_ch11_intimate','intimate-relations','Chapter 11','Intimate Relations',
   'Chapter 11 of Family Purity by Rabbi Fishel Jacobs: marital relations in holiness, modesty, and holy books and a mezuzah in the room, with sources.',
   'Intimate Relations in Jewish Law'),
@@ -106,7 +106,7 @@ for _name,_slug,_num,_title,_desc,_seo in [
   'Vestos: Time of the Anticipated Menstruation'),
  ('book_ch15_birth','birth','Chapter 15','Birth',
   'Chapter 15 of Family Purity by Rabbi Fishel Jacobs: the laws of family purity before and after childbirth, and after a miscarriage, with sources.',
-  'Birth and Family Purity in Jewish Law'),
+  'Niddah After Childbirth: When to Go to the Mikvah'),
 ]:
     PAGES[_name]={'slug':_slug,'num':_num,'title':_title,'pdf':None,'desc':_desc,'seo':_seo,'book':True,'drop_lines':BOOK_HEAD,'fig_alts':_ALTS,
                   'fix_html':{**BOOK_FIX_ALL,**BOOK_FIX.get(_name,{})}}

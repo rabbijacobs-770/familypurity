@@ -16,7 +16,7 @@ CHAPTERS = {
  'preparing-for-immersion': dict(
     src='review/sources/ch7-preparing-for-immersion.rtf', num='Chapter 7', title='Preparing for Immersion', img_dir='images/ch7',
     desc='Chapter 7 of Family Purity by Rabbi Fishel Jacobs, from the forthcoming expanded edition: how to prepare for immersion in the mikvah (hafifah), with every source.',
-    seo='Preparing for Immersion in the Mikvah (Hafifah)',
+    seo='How to Prepare for the Mikvah (Hafifah)',
     alts=['Diagram: the seventh of the seven white days. Ideally, preparations last from before sunset until after nightfall.',
           'Diagram of hafifah one day before immersion: the second night of a two-day Yom Tov; motzei Shabbos that is Yom Tov; Friday night when Friday is Yom Tov.',
           'Diagram of hafifah on Friday or a weekday, and again just before immersion on the night after Shabbos or Yom Tov.',

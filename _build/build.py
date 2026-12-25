@@ -251,6 +251,9 @@ def glossify(h, used):
             if h.rfind('<',0,m.start())>h.rfind('>',0,m.start()): continue
             if '<label' in h[max(0,m.start()-200):m.start()] and '</small>' not in h[max(0,m.start()-200):m.start()]: continue
             btn=f'<button class="term" type="button" data-word="{term}" data-def="{html.escape(defn)}">{m.group(1)}</button>'
+            g=m.group(0); o,c=g.startswith('<em>'),g.endswith('</em>')
+            if c and not o: btn+='</em>'      # keep a closing tag whose opening tag sits before a space
+            if o and not c: btn='<em>'+btn
             h=h[:m.start()]+btn+h[m.end():]; used.add(term); break
     return h
 
